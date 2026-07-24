@@ -1,0 +1,28 @@
+ 
+    #its_tell_color{
+    width: 150px;
+    height: 70px;
+    border: 2px solid #ccc;
+    background-color: pink;
+}
+
+.header-el{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+}
+
+#drop-down-el{
+    padding: 10px;
+}
+#get-colour-el{
+    padding: 10px;
+}
+
+
+#colors-container{
+    display: flex;
+    margin-top: 20px;
+}
+
